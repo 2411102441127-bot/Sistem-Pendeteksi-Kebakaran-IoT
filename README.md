@@ -125,6 +125,6 @@ Sistem dapat mendeteksi indikasi api melalui sensor infrared dan mendeteksi gas 
 
 Project ini merupakan penerapan teknologi Internet of Things (IoT) dalam bidang keamanan rumah, khususnya sebagai prototipe sistem pendeteksi dini kebakaran dengan alarm dan notifikasi berbasis internet.
 
----
+
 
 Project UAS Internet of Things (IoT)
