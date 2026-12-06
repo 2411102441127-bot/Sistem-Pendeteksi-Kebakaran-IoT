@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoring Kebakaran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div>
+            <h1>🔥 Fire Monitoring System</h1>
+            <p>Sistem Monitoring dan Pendeteksi Dini Kebakaran</p>
+        </div>
+        <div class="connection" id="connection">
+            Menghubungkan...
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Dashboard Monitoring Kebakaran</h2>
+            <p>Pemantauan kondisi gas dan api secara realtime.</p>
+        </section>
+
+        <section class="status-card" id="fireCard">
+            <div class="fire-icon">🛡️</div>
+            <div>
+                <h2 id="fireStatus">Menunggu Data</h2>
+                <p id="fireDescription">
+                    Menunggu pembacaan sensor...
+                </p>
+            </div>
+        </section>
+
+        <section class="sensor-container">
+
+            <div class="sensor-card">
+                <div class="sensor-icon">💨</div>
+                <h3>Sensor Gas MQ-2</h3>
+                <p class="sensor-value" id="smokeStatus">--</p>
+                <span class="sensor-label" id="smokeDescription">
+                    Menunggu data
+                </span>
+            </div>
+
+            <div class="sensor-card">
+                <div class="sensor-icon">🔥</div>
+                <h3>Flame Sensor</h3>
+                <p class="sensor-value" id="flameStatus">--</p>
+                <span class="sensor-label" id="flameDescription">
+                    Menunggu data
+                </span>
+            </div>
+
+        </section>
+
+        <section class="information">
+            <h3>Informasi Sistem</h3>
+
+            <div class="info-row">
+                <span>Status Database</span>
+                <strong id="databaseStatus">Menghubungkan...</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Terakhir diperbarui</span>
+                <strong id="lastUpdate">--</strong>
+            </div>
+
+            <div class="info-row">
+                <span>Sumber Data</span>
+                <strong>ESP8266</strong>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Sistem Monitoring Kebakaran Berbasis IoT</p>
+        </footer>
+
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
