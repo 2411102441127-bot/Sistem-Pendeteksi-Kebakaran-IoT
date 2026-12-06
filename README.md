@@ -23,25 +23,25 @@ Ketika sensor mendeteksi kondisi yang berpotensi membahayakan, sistem akan menga
 
 Komponen hardware yang digunakan dalam project ini adalah:
 
-1. NodeMCU ESP8266
+- NodeMCU ESP8266
    Sebagai mikrokontroler utama yang mengolah data sensor dan menghubungkan sistem ke internet.
 
-2. Sensor Infrared
+- Sensor Infrared
    Digunakan untuk mendeteksi indikasi api.
 
-3. Sensor MQ-2
+- Sensor MQ-2
    Digunakan untuk mendeteksi gas atau asap melalui keluaran digital (DO).
 
-4. Buzzer
+- Buzzer
    Digunakan sebagai alarm peringatan ketika terdeteksi kondisi yang memenuhi kriteria bahaya.
 
-5. Breadboard
+- Breadboard
    Digunakan sebagai tempat merangkai komponen elektronik.
 
-6. Kabel Jumper
+- Kabel Jumper
    Digunakan untuk menghubungkan setiap komponen.
 
-7. Resistor
+- Resistor
    Digunakan untuk mendukung rangkaian elektronik dan menyesuaikan tegangan sinyal sesuai kebutuhan.
 
 4. Software dan Teknologi
@@ -56,29 +56,29 @@ Komponen hardware yang digunakan dalam project ini adalah:
 
 5. Fitur Sistem
 
-1. Deteksi Api
+- Deteksi Api
    Menggunakan sensor infrared untuk mendeteksi indikasi api.
 
-2. Deteksi Gas dan Asap
+- Deteksi Gas dan Asap
    Menggunakan sensor MQ-2 dengan keluaran digital (DO).
 
-3. Alarm Buzzer
+- Alarm Buzzer
    Buzzer berbunyi ketika sistem mendeteksi kondisi yang memenuhi kriteria peringatan.
 
-4. Dashboard Web
+- Dashboard Web
    Menampilkan informasi dan perubahan status sensor secara langsung.
 
-5. Notifikasi Telegram
+- Notifikasi Telegram
    Mengirimkan pesan peringatan kepada pengguna ketika terdeteksi indikasi bahaya.
 
 6. Cara Kerja Sistem
 
-1. Sensor infrared dan MQ-2 membaca kondisi lingkungan.
-2. NodeMCU ESP8266 menerima dan mengolah keluaran sensor.
-3. Ketika terdeteksi kondisi yang memenuhi kriteria peringatan, buzzer akan berbunyi.
-4. Informasi sensor dikirimkan ke Firebase.
-5. Dashboard Web menampilkan perubahan status sensor.
-6. Telegram mengirimkan notifikasi peringatan kepada pengguna.
+- Sensor infrared dan MQ-2 membaca kondisi lingkungan.
+-  NodeMCU ESP8266 menerima dan mengolah keluaran sensor.
+-  Ketika terdeteksi kondisi yang memenuhi kriteria peringatan, buzzer akan berbunyi.
+-  Informasi sensor dikirimkan ke Firebase.
+-  Dashboard Web menampilkan perubahan status sensor.
+-  Telegram mengirimkan notifikasi peringatan kepada pengguna.
 
 7. Struktur Repository
 
@@ -94,21 +94,21 @@ Sistem-Pendeteksi-Kebakaran-IoT/
 
 A. Menjalankan Hardware
 
-1. Siapkan NodeMCU ESP8266 dan seluruh komponen.
-2. Hubungkan sensor infrared, MQ-2, dan buzzer sesuai rangkaian.
-3. Buka file "Fire_detection.ino" menggunakan Arduino IDE.
-4. Sesuaikan konfigurasi Wi-Fi, Firebase, dan Telegram Bot.
-5. Hubungkan NodeMCU ke komputer.
-6. Pilih board dan port yang sesuai.
-7. Upload program ke NodeMCU ESP8266.
+- Siapkan NodeMCU ESP8266 dan seluruh komponen.
+- Hubungkan sensor infrared, MQ-2, dan buzzer sesuai rangkaian.
+- Buka file "Fire_detection.ino" menggunakan Arduino IDE.
+- Sesuaikan konfigurasi Wi-Fi, Firebase, dan Telegram Bot.
+- Hubungkan NodeMCU ke komputer.
+- Pilih board dan port yang sesuai.
+- Upload program ke NodeMCU ESP8266.
 
 B. Menjalankan Dashboard Web
 
-1. Buka folder project menggunakan Visual Studio Code.
-2. Pastikan file "index.html", "style.css", dan "script.js" berada dalam satu folder.
-3. Sesuaikan konfigurasi Firebase pada file yang digunakan.
-4. Jalankan file "index.html" menggunakan browser.
-5. Pastikan koneksi internet tersedia agar dashboard dapat menerima pembaruan data.
+- Buka folder project menggunakan Visual Studio Code.
+- Pastikan file "index.html", "style.css", dan "script.js" berada dalam satu folder.
+- Sesuaikan konfigurasi Firebase pada file yang digunakan.
+- Jalankan file "index.html" menggunakan browser.
+- Pastikan koneksi internet tersedia agar dashboard dapat menerima pembaruan data.
 
 9. Hasil yang Diharapkan
 
