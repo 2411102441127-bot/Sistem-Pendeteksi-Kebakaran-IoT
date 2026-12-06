@@ -21,14 +21,28 @@ Ketika sensor mendeteksi kondisi yang berpotensi membahayakan, sistem akan menga
 
 3. Komponen Hardware
 
-No.| Komponen| Fungsi
-1| NodeMCU ESP8266| Mikrokontroler utama
-2| Sensor Infrared| Mendeteksi indikasi api
-3| Sensor MQ-2| Mendeteksi gas atau asap
-4| Buzzer| Memberikan alarm peringatan
-5| Breadboard| Tempat merangkai komponen
-6| Kabel Jumper| Menghubungkan komponen
-7| Resistor| Mendukung rangkaian elektronik
+Komponen hardware yang digunakan dalam project ini adalah:
+
+1. NodeMCU ESP8266
+   Sebagai mikrokontroler utama yang mengolah data sensor dan menghubungkan sistem ke internet.
+
+2. Sensor Infrared
+   Digunakan untuk mendeteksi indikasi api.
+
+3. Sensor MQ-2
+   Digunakan untuk mendeteksi gas atau asap melalui keluaran digital (DO).
+
+4. Buzzer
+   Digunakan sebagai alarm peringatan ketika terdeteksi kondisi yang memenuhi kriteria bahaya.
+
+5. Breadboard
+   Digunakan sebagai tempat merangkai komponen elektronik.
+
+6. Kabel Jumper
+   Digunakan untuk menghubungkan setiap komponen.
+
+7. Resistor
+   Digunakan untuk mendukung rangkaian elektronik dan menyesuaikan tegangan sinyal sesuai kebutuhan.
 
 4. Software dan Teknologi
 
